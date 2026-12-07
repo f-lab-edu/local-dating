@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${abcd}
+    password: ${1234}
